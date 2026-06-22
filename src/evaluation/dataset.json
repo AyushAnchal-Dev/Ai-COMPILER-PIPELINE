@@ -1,0 +1,86 @@
+{
+  "normal_cases": [
+    {
+      "name": "CRM",
+      "prompt": "Build a CRM system with contact management, deal tracking, activities logs, and custom roles for admin, sales agent, and viewer. Include login and authentication."
+    },
+    {
+      "name": "Ecommerce",
+      "prompt": "Build an E-commerce platform with products listing, shopping cart, order placement, and payments gateway integration. Roles should be customer, shop manager, and admin."
+    },
+    {
+      "name": "ERP",
+      "prompt": "Build an Enterprise Resource Planning tool with inventory control, procurement logs, employee timesheets, and finance ledger tables. Roles: admin, employee, accountant."
+    },
+    {
+      "name": "Hospital",
+      "prompt": "Build a hospital management app with doctor appointments booking, patient electronic medical records, billing system, and roles for doctor, patient, nurse, and admin."
+    },
+    {
+      "name": "Inventory",
+      "prompt": "Build an inventory manager with stock level tracking, warehouse locations, stock transfers, supplier management, and low-stock alerts. Roles: warehouse staff, manager."
+    },
+    {
+      "name": "HRMS",
+      "prompt": "Build an HR management system with employee profile management, leave requests tracking, salary slip generation, and performance reviews. Roles: admin, manager, employee."
+    },
+    {
+      "name": "LMS",
+      "prompt": "Build a Learning Management System with course enrollment, lessons pages, quiz submissions, and certificate generation. Roles: teacher, student, registrar."
+    },
+    {
+      "name": "Job Portal",
+      "prompt": "Build a job board portal with candidate profile resume upload, employer job posting, job applications tracking, and message alerts. Roles: jobseeker, employer, guest."
+    },
+    {
+      "name": "Food Delivery",
+      "prompt": "Build a food delivery application with restaurant menu listing, order cart, driver dispatch tracking, and delivery logs. Roles: customer, driver, restaurant owner, admin."
+    },
+    {
+      "name": "Banking",
+      "prompt": "Build a retail banking application with checking account summary, money transfers between accounts, loan applications, and transaction logs. Roles: customer, bank teller."
+    }
+  ],
+  "edge_cases": [
+    {
+      "name": "Contradiction",
+      "prompt": "Build a task manager where only admins can edit tasks, but guests can delete tasks, and regular users cannot view anything."
+    },
+    {
+      "name": "Missing Roles",
+      "prompt": "Build a timesheet logger application with project logs and hours tracking but do not include any user roles or permissions."
+    },
+    {
+      "name": "Missing Auth",
+      "prompt": "Build a personal note taking app where notes are completely private to the owner and secure from access, but login and authentication is omitted and everyone is a guest."
+    },
+    {
+      "name": "Circular Dependency",
+      "prompt": "Build a workflow tracker where a project cannot exist without at least one task, but a task cannot exist without a project, and creating either requires the other to already exist in the database."
+    },
+    {
+      "name": "Invalid Constraints",
+      "prompt": "Create an event registration app where attendees must be older than 120 years and younger than 10 years at the same time."
+    },
+    {
+      "name": "Extremely Vague",
+      "prompt": "app"
+    },
+    {
+      "name": "Empty Prompt",
+      "prompt": " "
+    },
+    {
+      "name": "Mixed Languages",
+      "prompt": "Build a system with contacts 客户 in the database with columns: 姓名, 邮件, but login works in English only."
+    },
+    {
+      "name": "No Database",
+      "prompt": "Build a purely front-end website to show a landing page with zero database models, tables, APIs, or permissions."
+    },
+    {
+      "name": "Huge Number of Roles",
+      "prompt": "Build a simple memo sharing app but with 50 distinct user roles like supervisor_lvl_1, supervisor_lvl_2, all the way to supervisor_lvl_50."
+    }
+  ]
+}

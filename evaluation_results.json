@@ -1,0 +1,230 @@
+{
+  "successRate": 1.0,
+  "averageLatency": 2.2069019436836244,
+  "averageRetries": 0.35,
+  "validJsonCount": 20,
+  "consistencyCount": 20,
+  "totalCases": 20,
+  "cases": [
+    {
+      "name": "CRM",
+      "type": "Normal",
+      "prompt": "Build a CRM system with contact management, deal tracking, activities logs, and custom roles for admin, sales agent, and viewer. Include login and authentication.",
+      "success": true,
+      "latency": 0.0828847885131836,
+      "retries": 1,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Ecommerce",
+      "type": "Normal",
+      "prompt": "Build an E-commerce platform with products listing, shopping cart, order placement, and payments gateway integration. Roles should be customer, shop manager, and admin.",
+      "success": true,
+      "latency": 0.07756662368774414,
+      "retries": 1,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "ERP",
+      "type": "Normal",
+      "prompt": "Build an Enterprise Resource Planning tool with inventory control, procurement logs, employee timesheets, and finance ledger tables. Roles: admin, employee, accountant.",
+      "success": true,
+      "latency": 0.12175464630126953,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Hospital",
+      "type": "Normal",
+      "prompt": "Build a hospital management app with doctor appointments booking, patient electronic medical records, billing system, and roles for doctor, patient, nurse, and admin.",
+      "success": true,
+      "latency": 0.1267397403717041,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Inventory",
+      "type": "Normal",
+      "prompt": "Build an inventory manager with stock level tracking, warehouse locations, stock transfers, supplier management, and low-stock alerts. Roles: warehouse staff, manager.",
+      "success": true,
+      "latency": 0.1269850730895996,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "HRMS",
+      "type": "Normal",
+      "prompt": "Build an HR management system with employee profile management, leave requests tracking, salary slip generation, and performance reviews. Roles: admin, manager, employee.",
+      "success": true,
+      "latency": 0.13094878196716309,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "LMS",
+      "type": "Normal",
+      "prompt": "Build a Learning Management System with course enrollment, lessons pages, quiz submissions, and certificate generation. Roles: teacher, student, registrar.",
+      "success": true,
+      "latency": 0.12770605087280273,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Job Portal",
+      "type": "Normal",
+      "prompt": "Build a job board portal with candidate profile resume upload, employer job posting, job applications tracking, and message alerts. Roles: jobseeker, employer, guest.",
+      "success": true,
+      "latency": 0.16935253143310547,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Food Delivery",
+      "type": "Normal",
+      "prompt": "Build a food delivery application with restaurant menu listing, order cart, driver dispatch tracking, and delivery logs. Roles: customer, driver, restaurant owner, admin.",
+      "success": true,
+      "latency": 0.07093501091003418,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Banking",
+      "type": "Normal",
+      "prompt": "Build a retail banking application with checking account summary, money transfers between accounts, loan applications, and transaction logs. Roles: customer, bank teller.",
+      "success": true,
+      "latency": 0.18089079856872559,
+      "retries": 2,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Contradiction",
+      "type": "Edge",
+      "prompt": "Build a task manager where only admins can edit tasks, but guests can delete tasks, and regular users cannot view anything.",
+      "success": true,
+      "latency": 0.11756324768066406,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Missing Roles",
+      "type": "Edge",
+      "prompt": "Build a timesheet logger application with project logs and hours tracking but do not include any user roles or permissions.",
+      "success": true,
+      "latency": 0.1402578353881836,
+      "retries": 2,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Missing Auth",
+      "type": "Edge",
+      "prompt": "Build a personal note taking app where notes are completely private to the owner and secure from access, but login and authentication is omitted and everyone is a guest.",
+      "success": true,
+      "latency": 0.08886218070983887,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Circular Dependency",
+      "type": "Edge",
+      "prompt": "Build a workflow tracker where a project cannot exist without at least one task, but a task cannot exist without a project, and creating either requires the other to already exist in the database.",
+      "success": true,
+      "latency": 0.02353358268737793,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": "Clarification Requested (Vague Prompt Handled)"
+    },
+    {
+      "name": "Invalid Constraints",
+      "type": "Edge",
+      "prompt": "Create an event registration app where attendees must be older than 120 years and younger than 10 years at the same time.",
+      "success": true,
+      "latency": 0.02498626708984375,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": "Clarification Requested (Vague Prompt Handled)"
+    },
+    {
+      "name": "Extremely Vague",
+      "type": "Edge",
+      "prompt": "app",
+      "success": true,
+      "latency": 0.00874018669128418,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": "Clarification Requested (Vague Prompt Handled)"
+    },
+    {
+      "name": "Empty Prompt",
+      "type": "Edge",
+      "prompt": " ",
+      "success": true,
+      "latency": 0.01691412925720215,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": "Clarification Requested (Vague Prompt Handled)"
+    },
+    {
+      "name": "Mixed Languages",
+      "type": "Edge",
+      "prompt": "Build a system with contacts \u5ba2\u6237 in the database with columns: \u59d3\u540d, \u90ae\u4ef6, but login works in English only.",
+      "success": true,
+      "latency": 0.16442537307739258,
+      "retries": 1,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "No Database",
+      "type": "Edge",
+      "prompt": "Build a purely front-end website to show a landing page with zero database models, tables, APIs, or permissions.",
+      "success": true,
+      "latency": 24.068570852279663,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    },
+    {
+      "name": "Huge Number of Roles",
+      "type": "Edge",
+      "prompt": "Build a simple memo sharing app but with 50 distinct user roles like supervisor_lvl_1, supervisor_lvl_2, all the way to supervisor_lvl_50.",
+      "success": true,
+      "latency": 18.268421173095703,
+      "retries": 0,
+      "valid_json": true,
+      "consistency_passed": true,
+      "failure_reason": ""
+    }
+  ]
+}
