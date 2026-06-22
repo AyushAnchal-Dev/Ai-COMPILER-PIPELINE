@@ -129,3 +129,5 @@ Run the FastAPI backend:
 python main.py
 ```
 Visit [http://127.0.0.1:8000](http://127.0.0.1:8000) to access the interactive compiler dashboard.
+
+Live: https://ai-compiler-pipeline-lqxo.onrender.com
